@@ -7,7 +7,7 @@ When removing the Wand all of the Spells will be applied and can be removed or r
 
 ## List of all Spells
 
-## Auxiliare
+### Auxiliare
 ID: 1<br>
 Spell Type: Regular (Self Applying)<br>
 Mana Cost: 15<br>
