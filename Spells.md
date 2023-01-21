@@ -6,42 +6,57 @@ Spells are contained in Spellbooks and can be applied in Magical Crafting Tables
 When removing the Wand all of the Spells will be applied and can be removed or replaced in Wand Crafters by simply placing the Wand in the Wand Crafter again and well... removing or replacing them!
 
 ## List of all Spells
-### Wingardium Leviosa<br>
-Spell Type: Regular (Ranged)<br>
-Mana Cost: 15<br>
-When hitting entities: Causes hit entity to start leviating for a few seconds<br>
-When hitting blocks: Summons an Area Effect Cloud which causes entities to levitate for a short amount of time
-
-### Ardo<br>
-Spell Type: Regular (Ranged)<br>
-Mana Cost: 10<br>
-When hitting entities: Sets hit entity on fire for a few seconds<br>
-When hitting blocks: Sets hit block on fire
-
-### Aguamenti<br>
-Spell Type: Regular (Ranged)<br>
-Mana Cost: 10<br>
-When hitting entities: Extinguished hit entity <br>
-When hitting blocks: Places a water block 
-
-### Consedo<br>
-Spell Type: Regular (Ranged)<br>
-Mana Cost: 25<br>
-When hitting entities: Causes hit entities to stop moving for a few seconds<br>
-When hitting blocks: Summons an Area Effect Cloud which slows entites down
-
-### Attonus
-Spell Type: Regular (Ranged)<br>
-Mana Cost: 25<br>
-When hitting entities: Causes hit entity to explode<br>
-When hitting blocks: Causes hit block to explode
 
 ## Auxiliare
+ID: 1
 Spell Type: Regular (Self Applying)<br>
 Mana Cost: 15<br>
 When used: Grants you faster regeneration but also slows you down
 
 ### Commovus
+ID: 2
 Spell Type: Regular (Self Applying)<br>
 Mana Cost: 15<br>
 When used: Teleports you 6 Blocks ahead of you (works through blocks)
+
+### Amogius
+ID: 3
+Spell Type: Dev Only(Self Applying)<br>
+Mana Cost: 0<br>
+When used: Instantly regenerates 5 mana points
+
+### Ardo<br>
+ID: 1001
+Spell Type: Regular (Ranged)<br>
+Mana Cost: 10<br>
+When hitting entities: Sets hit entity on fire for a few seconds<br>
+When hitting blocks: Sets hit block on fire
+
+### Wingardium Leviosa<br>
+ID: 1002
+Spell Type: Regular (Ranged)<br>
+Mana Cost: 15<br>
+When hitting entities: Causes hit entity to start leviating for a few seconds<br>
+When hitting blocks: Summons an Area Effect Cloud which causes entities to levitate for a short amount of time
+
+### Attonus
+ID: 1003
+Spell Type: Regular (Ranged)<br>
+Mana Cost: 25<br>
+When hitting entities: Causes hit entity to explode<br>
+When hitting blocks: Causes hit block to explode
+
+### Consedo<br>
+ID: 1004
+Spell Type: Regular (Ranged)<br>
+Mana Cost: 25<br>
+When hitting entities: Causes hit entities to stop moving for a few seconds<br>
+When hitting blocks: Summons an Area Effect Cloud which slows entites down
+
+
+### Aguamenti<br>
+ID: 1005
+Spell Type: Regular (Ranged)<br>
+Mana Cost: 10<br>
+When hitting entities: Extinguished hit entity <br>
+When hitting blocks: Places a water block 
