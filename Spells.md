@@ -21,7 +21,7 @@ When used: Teleports you 6 Blocks ahead of you (works through blocks)
 
 ### Amogius
 ID: 3<br>
-Spell Type: Dev Only(Self Applying)<br>
+Spell Type: Dev Only (Self Applying)<br>
 Mana Cost: 0<br>
 When used: Instantly regenerates 5 mana points
 
