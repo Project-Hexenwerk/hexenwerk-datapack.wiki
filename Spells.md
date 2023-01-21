@@ -1,4 +1,3 @@
-# Spells
 Spells are contained in Spellbooks and can be applied in Magical Crafting Tables, by selecting the "Wand Crafting" mode in one and then placing a Wand of your choice in the left Slot and whatever Spells you want to apply to it in the ones on the right:
 
 ![](https://i.postimg.cc/xqVq634d/2023-01-21-10-51-40.png)
