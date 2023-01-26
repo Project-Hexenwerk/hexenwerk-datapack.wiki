@@ -25,38 +25,57 @@ Spell Type: Dev Only (Self Applying)<br>
 Mana Cost: 0<br>
 When used: Instantly regenerates 5 mana points
 
+### Circulum Sanitatem
+ID: 4<br>
+Spell Type: Regular (Timed AOE, at player)<br>
+Mana Cost: 30<br>
+When used: Spawns a magical circle (which lasts 10 seconds) increasing the regeneration of all players in it
+ 
 ### Ardo<br>
 ID: 1001<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 10<br>
-When hitting entities: Sets hit entity on fire for a few seconds<br>
-When hitting blocks: Sets hit block on fire
+On Impact: Sets hit block on fire/Sets hit entity on fire for a few seconds<br>
 
 ### Wingardium Leviosa<br>
 ID: 1002<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 15<br>
-When hitting entities: Causes hit entity to start leviating for a few seconds<br>
-When hitting blocks: Summons an Area Effect Cloud which causes entities to levitate for a short amount of time
+On Impact: Summons an Area Effect Cloud which causes entities to levitate for a short amount of time/Causes hit entity to start leviating for a few seconds<br>
 
 ### Attonus
 ID: 1003<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 25<br>
-When hitting entities: Causes hit entity to explode<br>
-When hitting blocks: Causes hit block to explode
+On Impact: Causes hit block to explode/Causes hit entity to explode<br>
 
 ### Consedo<br>
 ID: 1004<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 25<br>
-When hitting entities: Causes hit entities to stop moving for a few seconds<br>
-When hitting blocks: Summons an Area Effect Cloud which slows entites down
-
+On Impact: Summons an Area Effect Cloud which slows entites down/Causes hit entities to stop moving for a few seconds<br>
+ 
 
 ### Aguamenti<br>
 ID: 1005<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 10<br>
-When hitting entities: Extinguished hit entity <br>
-When hitting blocks: Places a water block 
+On Impact: Places a water block/Extinguished hit entity <br>
+
+### Ignis Temptates<br>
+ID: 1006<br>
+Spell Type: Advanced (Ranged, Timed AOE)<br>
+Mana Cost: 75<br>
+On Impact: Places a burning rune which explodes after 1.5 seconds causing all entities within a range of 10 blocks to catch fire and get damaged
+
+### Iunior<br>
+ID: 1007<br>
+Spell Type: Regular (Ranged, Instant)<br>
+Mana Cost: 10<br>
+On Impact: Causes hit entities to go back into their smallest/baby form for the rest of eternity<br>
+
+### Terrae Motus<br>
+ID: 1008<br>
+Spell Type: Regular (Ranged, Timed AOE)<br>
+Mana Cost: 80 <br>
+On Impact: Causes an earthquake damaging all entities within and dealing additional damage to entities hit by blocks
