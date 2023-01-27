@@ -1,2 +1,3 @@
-Welcome to the wiki of the Hexenwerk datapack :) <br>
-You can use the sidebar to navigate through pages!
+Welcome to the Wiki of the Hexenwerk Datapack, the place where you can find all the information (and more) you will ever need when using this in your minecraft worlds! (In case you still have questions after reading through the wiki, make sure to ask them in my [discord server](https://discord.gg/Cz4b7sBQaE))
+<br>
+You can navigate through the pages using the sidebar on the right (desktop) or on the bottom (mobile) of the page
