@@ -23,5 +23,5 @@ Activated by using Developer's Stone, replaces the Mana Bar with some additional
 
 ### Pages Relevant This One
 * [Mana](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Mana)
-* [Wand](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Items/Wand)
-* [Spells/Spell IDs](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Spells/list-of-all-spells)
+* [Wand](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Items#Wand)
+* [Spells/Spell IDs](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Spells#list-of-all-spells)
