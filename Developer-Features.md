@@ -10,13 +10,18 @@ Granting yourself this tag using `/tag @s add hexenwerk.announce_spell_uses` wil
 Granting yourself this tag using `/tag @s add hexenwerk.ignore_default_mana_max` will allow you to set your own maximum amount of mana to whatever value you want, ignoring the one set in the config file using `/scoreboard players set @s hexenwerk.mana_max <value>`
 
 ### Amogius Spell
-This spell instantly regnerates 10 mana when used and can be cheated in just like any other spell
+This spell instantly regnerates 10 [Mana](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Mana) when used and can be cheated in just like any other Spell
 
 ### Developer's Stone
 This item can be cheated in using `/loot give @s loot hexenwerk:items/dev_stone` and allows you to toggle between `Debug`, `Dev` and `Disabled` mode by simply `rightclicking`
 
 ### Dev Mode
-Activated by using Developer's Stone allows you to increase (`F`) or decrase (`F + Shift`) the ID of the first spell on your Wand by 1. Please note that this will only update the stored Spell-ID and none of the other information stored in the wand which ~might~ WILL cause the spell name to display wrongly in various places and also WILL NOT change the amount of mana that is used to cast the spell, since these values are stored in different parts of the Wands NBT data, which i can not manipulate that easily
+Activated by using Developer's Stone allows you to increase (`F`) or decrase (`F + Shift`) the ID of the first Spell on your Wand by 1. Please note that this will only update the stored Spell-ID and none of the other information stored in the Wand which ~might~ WILL cause the spell name to display wrongly in various places and also WILL NOT change the amount of Mana that is used to cast the Spell, since these values are stored in different parts of the Wand's NBT data, which I can not manipulate that easily. 
 
 ### Debug Mode
 Activated by using Developer's Stone, replaces the Mana Bar with some additional information about your current and maximum amount of mana, ID of your currently selected Spell and selected Wand slot
+
+### Pages Relevant This One
+* [Mana](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Mana)
+* [Wand](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Items/Wand)
+* [Spells/Spell IDs](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Spells/list-of-all-spells)
