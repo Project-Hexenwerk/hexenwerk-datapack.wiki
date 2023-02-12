@@ -79,3 +79,7 @@ ID: 1008<br>
 Spell Type: Regular (Ranged, Timed AOE)<br>
 Mana Cost: 80 <br>
 On Impact: Causes an earthquake damaging all entities within and dealing additional damage to entities hit by blocks
+
+### Custom Spells <br>
+You can add your own fully customisable spells using Spellpacks! <br>
+Read more about them here: https://github.com/Hexenwerk-Studios/hexenwerk-datapack/wiki/Spellpacks
