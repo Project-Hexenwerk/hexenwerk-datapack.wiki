@@ -15,6 +15,9 @@ This spell instantly regnerates 10 [Mana](https://github.com/Flynecraft/Hexenwer
 ### Developer's Stone
 This item can be cheated in using `/loot give @s loot hexenwerk:items/dev_stone` and allows you to toggle between `Debug`, `Dev` and `Disabled` mode by simply `rightclicking`
 
+### Developer's Desk
+This item can be cheated in using `/loot give @s loot hexenwerk:blocks/dev_desk` and allows you to easily access any items added by the datapack. Note that every player can access this block once placed down.
+
 ### Dev Mode
 Activated by using Developer's Stone allows you to increase (`F`) or decrase (`F + Shift`) the ID of the first Spell on your Wand by 1. Please note that this will only update the stored Spell-ID and none of the other information stored in the Wand which ~might~ WILL cause the spell name to display wrongly in various places and also WILL NOT change the amount of Mana that is used to cast the Spell, since these values are stored in different parts of the Wand's NBT data, which I can not manipulate that easily. 
 
