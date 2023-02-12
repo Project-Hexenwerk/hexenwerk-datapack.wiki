@@ -20,8 +20,3 @@ Activated by using Developer's Stone allows you to increase (`F`) or decrase (`F
 
 ### Debug Mode
 Activated by using Developer's Stone, replaces the Mana Bar with some additional information about your current and maximum amount of mana, ID of your currently selected Spell and selected Wand slot
-
-### Pages Relevant This One
-* [Mana](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Mana)
-* [Wand](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Items#Wand)
-* [Spells/Spell IDs](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Spells#list-of-all-spells)
