@@ -3,8 +3,8 @@ Some versions (all alpha versions and higher versions containing '+d' on the end
 ### `hexenwerk.ignore_mana_cost`
 Granting yourself this tag using `/tag @s add hexenwerk.ignore_mana_cost` will stop you from consuming mana when using spells, essentially granting you infinite mana
 
-### `hexenwerk.announce_spell_uses`
-Granting yourself this tag using `/tag @s add hexenwerk.announce_spell_uses` will announce spells being cast in chat using this format: `<Player Name> Spell!` <br> (This might be enabled for all players by default in future updates)
+### `hexenwerk.mute_spell_uses`
+Granting yourself this tag using `/tag @s add hexenwerk.mute_spell_uses` will stop casted spells displaying in chat
 
 ### `hexenwerk.ignore_default_mana_max`
 Granting yourself this tag using `/tag @s add hexenwerk.ignore_default_mana_max` will allow you to set your own maximum amount of mana to whatever value you want, ignoring the one set in the config file using `/scoreboard players set @s hexenwerk.mana_max <value>`
