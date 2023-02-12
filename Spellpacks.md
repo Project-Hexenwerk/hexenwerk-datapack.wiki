@@ -55,8 +55,33 @@ In these files paste this:
     "values":["path:to/file/location"] 
 }
 ```
-Make sure to replace `path:to/file/location` with paths redirecting to the correct function file(s) (files referenced here should not be placed in the `hexenwerk_spellpack` namespack but rather another unique one)! <br>
-The file refer
+Make sure to replace `path:to/file/location` with paths redirecting to the correct function file(s) (files referenced here should not be placed in the `hexenwerk_spellpack` namespack but rather another unique one)! <br> <br>
+**block_impact_run.json** <br>
+The file referenced here will be run when any spell hits a block and you should ideally check which of your spells was actually landed here (you don't need to check for spells contained in Hexenwerk itself!). <br>
+A function referenced here could look something like this and will be executed `at` the spell's landing position but `as` the caster:
+```mcfunction
+#block_impact_run
+execute if score .current hexenwerk.spell_id matches 2001 run function path:to/function/that/will/be/executed/on/block/impact
+```
+<br>
+
+**entity_impact.json** <br>
+The file referenced here will be run when any spell hits an entityand you should ideally check which of your spells was actually landed here (you don't need to check for spells contained in Hexenwerk itself!). <br>
+A function referenced here could look something like this and will be executed `at` the spell's landing position but `as` the caster:
+```mcfunction
+#entity_impact
+execute if score .current hexenwerk.spell_id matches 2001 as @e[type=#hexenwerk:mob,dx=0.05,dy=0.05,dz=0.05,tag=!hexenwerk.spell.caster,limit=1,sort=nearest] at @s run function path:to/function/that/will/be/executed/on/entity/impact
+```
+<br>
+
+**particles.json** <br>
+The file referenced here will be run while the raycast is currently cast every 0.1 blocks and can for example be used to display particles fitting your spell!
+The function referenced here could look something like this and will be executed `at` the raycasts current position and `as` the caster:
+```mcfunction
+#particles
+execute if score #current hexenwerk.spell_id matches 2001 if predicate hexenwerk:percent/20 run particle flame^ ^ ^-0.1 0 0 0 0 5 force
+```
+
 ### No Raycast
 
 TO BE CONTINUED
