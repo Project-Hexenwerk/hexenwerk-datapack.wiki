@@ -41,5 +41,22 @@ Before we start actually coding your new spell, here are all values that you can
 <br>
 Now let's get to actually executing code for specfic spells! <br>
 First you need to define some function tags in your datapack. Note that all of these need to be placed in a namespace called `hexenwerk_spellpack`! <br>
+Once you created that folder as well as the ones needed for function tags, open the `functions` tag inside of the `tags` folder and create two new folders: `raycast` and `no raycast`.
+### Raycast
+All files in this folder will be needed for ranged spells!
+Create 3 files:
+`block_impact_run.json`
+`entity_impact.json`
+`particles.json`
+In these files paste this:
+```json
+{
+    "replace": false,
+    "values":["path:to/file/location"] 
+}
+```
+Make sure to replace `path:to/file/location` with paths redirecting to the correct function file(s) (files referenced here should not be placed in the `hexenwerk_spellpack` namespack but rather another unique one)! <br>
+The file refer
+### No Raycast
 
-
+TO BE CONTINUED
