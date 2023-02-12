@@ -9,6 +9,8 @@ To install a Spellpack just drag it into the datapacks folder of your world, jus
 Spellpacks basically allow you to inject code into specific places of Hexenenwerk without needing to actually edit anything of the original files and interferring with other Spellpacks, here is how you do it!
 
 ## Adding Spellbook Items
-Spellbooks that hold your custom Spells are the most important part of your Spellpack since they hold all of the information about your spell
+Spellbooks that hold your custom Spells are the most important part of your Spellpack since they hold all of the information about your spell!
+For your Spells to be easily obtainable we reccomend putting them into a loot table or a function granting them to the player. The list below only shows nbt tags added by the datapack and does not account ones already present in vanilla like `CustomModelData`(`1725` for empty spells), `display.Name` (`{\"translate\":\"item.hexenwerk.spellbook\",\"color\":\"#62DEDE\",\"italic\":false}'`) and `display.Lore` (`['{\"text\":\"<spell name>\",\"color\":\"<spell color>\",\"italic\":false}']`) <br>
+This is all the information stored in Spellbooks:
 
 to be continued
