@@ -44,10 +44,10 @@ First you need to define some function tags in your datapack. Note that all of t
 Once you created that folder as well as the ones needed for function tags, open the `functions` tag inside of the `tags` folder and create two new folders: `raycast` and `no raycast`.
 ### Raycast
 All files in this folder will be needed for ranged spells!
-Create 3 files:
-`block_impact_run.json`
-`entity_impact.json`
-`particles.json`
+Create 3 files: <br>
+`block_impact_run.json` <br>
+`entity_impact.json` <br>
+`particles.json` <br>
 In these files paste this:
 ```json
 {
@@ -83,5 +83,21 @@ execute if score #current hexenwerk.spell_id matches 2001 if predicate hexenwerk
 ```
 
 ### No Raycast
+All files in this folder will be needed for unranged spells! <br>
+You only need to create one file: <br>
+`main.json` <br> <br>
+Fill it the same way you would have done of any of the raycast files. <br>
+The file referenced here will be run whenever any player uses a spell, as well as `as` and `at` that player and can be used to check which spell the player actually cast
+```mcfunction
+#no_raycast/main
+execute if score @s hexenwerk.spell_id matches 201 at @s run function path:to/function/that/will/be/executed/on/use
+```
 
-TO BE CONTINUED
+### Impact/Use Functions
+What the spells do when used or on impact were just linked by you in the function files and you can basically put whatever you want into them!
+
+### Example Spellpack
+An example Spellpack containing both a raned and an unraged spell can be found here: <br>
+https://github.com/Hexenwerk-Studios/example-spellpack <br>
+(Note that this is only the datapack and not an example for the recourcepack)
+
