@@ -31,13 +31,13 @@ Spell Type: Regular (Timed AOE, at player)<br>
 Mana Cost: 30<br>
 When used: Spawns a magical circle (which lasts 10 seconds) increasing the regeneration of all players in it
  
-### Ardo<br>
+### Ardo
 ID: 1001<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 10<br>
 On Impact: Sets hit block on fire/Sets hit entity on fire for a few seconds<br>
 
-### Wingardium Leviosa<br>
+### Wingardium Leviosa
 ID: 1002<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 15<br>
@@ -49,37 +49,37 @@ Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 25<br>
 On Impact: Causes hit block to explode/Causes hit entity to explode<br>
 
-### Consedo<br>
+### Consedo
 ID: 1004<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 25<br>
 On Impact: Summons an Area Effect Cloud which slows entites down/Causes hit entities to stop moving for a few seconds<br>
  
 
-### Aguamenti<br>
+### Aguamenti
 ID: 1005<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 10<br>
 On Impact: Places a water block/Extinguished hit entity <br>
 
-### Ignis Temptates<br>
+### Ignis Temptates
 ID: 1006<br>
 Spell Type: Advanced (Ranged, Timed AOE)<br>
 Mana Cost: 75<br>
 On Impact: Places a burning rune which explodes after 1.5 seconds causing all entities within a range of 10 blocks to catch fire and get damaged
 
-### Iunior<br>
+### Iunior
 ID: 1007<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 10<br>
 On Impact: Causes hit entities to go back into their smallest/baby form for the rest of eternity<br>
 
-### Terrae Motus<br>
+### Terrae Motus
 ID: 1008<br>
 Spell Type: Regular (Ranged, Timed AOE)<br>
 Mana Cost: 80 <br>
 On Impact: Causes an earthquake damaging all entities within and dealing additional damage to entities hit by blocks
 
-### Custom Spells <br>
+### Custom Spells
 You can add your own fully customisable spells using Spellpacks! <br>
 Read more about them here: https://github.com/Hexenwerk-Studios/hexenwerk-datapack/wiki/Spellpacks
