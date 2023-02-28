@@ -27,6 +27,6 @@ Requirements: Have at least one Wand in your inventory <br>
 
 
 ### 'You're A Wizard, Harry!'
-Description: "Cast your first spell"
-Advancement Type: Task
-Requirements: Cast a spell
+Description: "Cast your first spell" <br>
+Advancement Type: Task <br>
+Requirements: Cast a spell <br>
