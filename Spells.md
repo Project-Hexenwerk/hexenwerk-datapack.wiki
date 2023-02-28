@@ -15,7 +15,7 @@ Mana Cost: 15<br>
 When used: Grants you faster regeneration but also slows you down
 
 ### Commovus
-<img src="https://media.discordapp.net/attachments/1078640052386664488/1080133040619147325/auxiliare.png" width="75" /> <br>
+<img src="https://media.discordapp.net/attachments/1078640052386664488/1080136180609323160/commovus.png" width="75" /> <br>
 ID: 2<br>
 Spell Type: Regular (Self Applying)<br>
 Mana Cost: 15<br>
