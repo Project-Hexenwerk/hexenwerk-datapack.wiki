@@ -50,7 +50,7 @@ Mana Cost: 15<br>
 On Impact: Summons an Area Effect Cloud which causes entities to levitate for a short amount of time/Causes hit entity to start leviating for a few seconds<br>
 
 ### Attonus
-<img src="https://media.discordapp.net/attachments/1078640052386664488/1080138002027794502/magical_book.png" width="75" /> <br>
+<img src="https://media.discordapp.net/attachments/1078640052386664488/1081277172003655731/attonus.png?width=320&height=320" width="75" /> <br>
 ID: 1003<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 25<br>
