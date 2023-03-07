@@ -1,5 +1,5 @@
 Spellpacks allow anyone with basic datapacking experience to add their own spells to hexenwerk without editing the datapack itself  <br>
-They can be installed with ease, just like every other datapack and should be compitable with other spellpacks 99% of the time <br>
+They can be installed with ease, just like every other datapack and should be compatible with other spellpacks 99% of the time <br>
 **IMPORTANT: Long lasting spell events (like used in Terrae Motus and Circulum Sanitatem) currently aren't supported in spellpacks**
 
 # Installing Spellpacks
