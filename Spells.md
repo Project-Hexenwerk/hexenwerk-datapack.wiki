@@ -57,7 +57,7 @@ Mana Cost: 25<br>
 On Impact: Causes hit block to explode/Causes hit entity to explode<br>
 
 ### Consedo
-<img src="https://media.discordapp.net/attachments/1078640052386664488/1080138002027794502/magical_book.png" width="75" /> <br>
+<img src="https://media.discordapp.net/attachments/1078640052386664488/1087753893343137832/consedo_-_Kopie.png?width=77&height=77.png" width="75" /> <br>
 ID: 1004<br>
 Spell Type: Regular (Ranged, Instant)<br>
 Mana Cost: 25<br>
