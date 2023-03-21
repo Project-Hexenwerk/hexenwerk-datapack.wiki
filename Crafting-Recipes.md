@@ -25,7 +25,7 @@ These recipes can only be used in the Magical Crafting Table
 ### Attonus
 ![](https://media.discordapp.net/attachments/1078640052386664488/1087381749861994636/attonus.png?width=570&height=262)
 ### Consedo
-![](https://media.discordapp.net/attachments/1078623564820922420/1087384637954863154/magical_book.png?width=570&height=262)
+![](https://media.discordapp.net/attachments/1078640052386664488/1087753445982883912/consedo.png?width=570&height=262)
 ### Aguamenti
 ![](https://media.discordapp.net/attachments/1078640052386664488/1084911969972265101/aguamenti.png?width=570&height=262)
 ### Iunior
