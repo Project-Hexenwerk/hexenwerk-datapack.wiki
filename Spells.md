@@ -3,7 +3,8 @@ Spells are contained in Spellbooks and can be applied in Magical Crafting Tables
 
 ![](https://i.postimg.cc/xqVq634d/2023-01-21-10-51-40.png)
 
-When removing the Wand all of the Spells will be applied and can be removed or replaced in Wand Crafters by simply placing the Wand in the Wand Crafter again and well... removing or replacing them!
+When removing the Wand all of the Spells will be applied and can be removed or replaced in Wand Crafters by simply placing the Wand in the Wand Crafter again and well... removing or replacing them! <br>
+You can read about how to craft most of those [here](https://github.com/Project-Hexenwerk/hexenwerk-datapack/wiki/Crafting-Recipes)
 
 ## List of all Spells
 
