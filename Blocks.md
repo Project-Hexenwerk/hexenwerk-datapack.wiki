@@ -1,3 +1,5 @@
+You can read about how to craft most of those [here](https://github.com/Project-Hexenwerk/hexenwerk-datapack/wiki/Crafting-Recipes)
+
 ## Magical Flower
 Magical Flowers can be broken to obtain 1-3 [Magical Shards](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Items#magical-shard)
 
