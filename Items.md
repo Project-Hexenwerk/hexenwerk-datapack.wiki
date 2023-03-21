@@ -1,3 +1,5 @@
+You can read about how to craft most of those [here](https://github.com/Project-Hexenwerk/hexenwerk-datapack/wiki/Crafting-Recipes)
+
 ### Magical Shard 
 Magical Shards are dropped when breaking Magical Flowers and can be used to craft Magical Crystals and Magical Crafting Tables
 
