@@ -28,7 +28,9 @@ These recipes can only be used in the Magical Crafting Table
 ![](https://media.discordapp.net/attachments/1078640052386664488/1087753445982883912/consedo.png?width=570&height=262)
 ### Aguamenti
 ![](https://media.discordapp.net/attachments/1078640052386664488/1084911969972265101/aguamenti.png?width=570&height=262)
+### Ignis Tempates
+![](https://media.discordapp.net/attachments/1078640052386664488/1087381750155587634/ignis_temptates.png?width=570&height=262)
 ### Iunior
-
+![](https://media.discordapp.net/attachments/1078640052386664488/1088517112974299186/iunior.png?width=570&height=262)
 ### Terrae Motus
 ![](https://media.discordapp.net/attachments/1078640052386664488/1087381750432419882/terrae_motus.png?width=570&height=262)
