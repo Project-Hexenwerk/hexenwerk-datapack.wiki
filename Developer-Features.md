@@ -19,4 +19,4 @@ This item can be cheated in using `/loot give @s loot hexenwerk:blocks/dev_desk`
 Activated by using Developer's Stone allows you to increase (`F`) or decrase (`F + Shift`) the ID of the first Spell on your Wand by 1. Please note that this will only update the stored Spell-ID and none of the other information stored in the Wand which ~might~ WILL cause the spell name to display wrongly in various places and also WILL NOT change the amount of Mana that is used to cast the Spell, since these values are stored in different parts of the Wand's NBT data, which I can not manipulate that easily. 
 
 ### Debug Mode
-Activated by using Developer's Stone, replaces the Mana Bar with some additional information about your current and maximum amount of mana, ID of your currently selected Spell and selected Wand slot
+Activated by using Developer's Stone, replaces the mana bar with some additional information above your hotbar. More featurs might be coming in the future
