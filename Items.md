@@ -12,6 +12,6 @@ You can use `shift + rightclick` to cycle between applied spells and `rightclick
 They can be crafted using 2 Sticks and 1 Magical Crystal in a regular Crafting Table using this pattern:
 
 ### Spellbooks
-(Internally refered to as "magical_book" at times)
+(Internally refered to as "magical_book" at times) <br>
 These Books can hold powerful spells which then can be applied to Wands in Magical Crafting Tables!
 There currently are 12 Spells these can hold, click [here](https://github.com/Flynecraft/Hexenwerk-Datapack/wiki/Spells) to view them all!
