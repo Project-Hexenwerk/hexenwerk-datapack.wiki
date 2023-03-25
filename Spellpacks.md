@@ -30,15 +30,6 @@ Spellbook textures work like any other custom minecraft textures you would add u
 ## Adding Spell Functionality
 Till now you mainly setup how spells will be displayed visually (as in chat, lore, on screen, when selected etc.) but now we're getting to actually adding functionality to them. The datapack currently allows you to add two types of spells via Spellpacks, ranged and unranged spells. Since you have already advanced to this section you probably already decided which type of spell you want to create and definded so in your spellbooks `hexenwerk-contained_spell` tag, if not you should probably do that!
 <br> <br>
-Before we start actually coding your new spell, here are all values that you can read from (changing these values is possible but not recommended) while executing your spell (stored in scoreboards). These scoreboards are already part of the original Hexenwerk datapack and you don't need to create them yourself: <br>
-`hexenwerk.spell_slot`: The slot the caster, any player, currently has selected <br>
-`hexenwerk.mana_cost`: The cost of the spell casted by any player, previously defined in the Spellbook's nbt data <br>
-`hexenwerk.mana_max`: The maximum amount of mana any player can store <br>
-`hexenwerk.mana_percentage`: The current amount of mana any player has left (in percent) <br>
-`hexenwerk.selected_minecraft_slot`: The hotbar slot any player currently has selected <br>
-`hexenwerk.selected_minecraft_slot_old`: The hotbar slot any player had selected one tick ago <br>
-(Although i don't know why anyone would use any of those, it still might be interesting to know about 'em) <br> 
-<br>
 Now let's get to actually executing code for specfic spells! <br>
 First you need to define some function tags in your datapack. Note that all of these need to be placed in a namespace called `hexenwerk_spellpack`! <br>
 Once you created that folder as well as the ones needed for function tags, open the `functions` tag inside of the `tags` folder and create two new folders: `raycast` and `no raycast`.
