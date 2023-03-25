@@ -23,3 +23,6 @@ Amulets are items which might provide boost of various types to you, as long as 
 
 ### Curses
 Curses will do everything to stop you from being able to enjoy the game, might it be via Effects, Enchantments, Entities or even something completely different
+
+### More
+You can find more planned features and features in progress [here](https://github.com/orgs/Project-Hexenwerk/projects/1)
