@@ -1,7 +1,7 @@
 ## How to use
 Spells are contained in Spellbooks and can be applied in Magical Crafting Tables, by selecting the "Wand Crafting" mode in one and then placing a Wand of your choice in the left Slot and whatever Spells you want to apply to it in the ones on the right:
 
-![](https://i.postimg.cc/xqVq634d/2023-01-21-10-51-40.png)
+![](https://media.discordapp.net/attachments/1078640052386664488/1089120753070395392/2023-03-25_10.34.57.png?width=349&height=262)
 
 When removing the Wand all of the Spells will be applied and can be removed or replaced in Wand Crafters by simply placing the Wand in the Wand Crafter again and well... removing or replacing them! <br>
 You can read about how to craft most of those [here](https://github.com/Project-Hexenwerk/hexenwerk-datapack/wiki/Crafting-Recipes)
