@@ -24,7 +24,7 @@ It is a semi rare drop from endermen!
 The Blazing Core is dropped from Blazes (or found in nether fortress chests) and used to upgrade the ardo to the ignis temptates spell!
 
 ## Explosive Core
-![](https://media.discordapp.net/attachments/1078640052386664488/1089126837529088070/explosive_core.png?width=77&height=77)
+![](https://media.discordapp.net/attachments/1078640052386664488/1089126837529088070/explosive_core.png?width=77&height=77) <br>
 The Explosive Core can be found in burried treasure chests and ship wrecks and used to craft the attonus spell!
 
 ### Spellbooks
