@@ -14,6 +14,19 @@ Wands are powerful items that are used to cast spells and can store up to three 
 You can use `shift + rightclick` to cycle between applied spells and `rightclick` to cast spells as long as you have enough mana
 They can be crafted using 2 Sticks and 1 Magical Crystal in a regular Crafting Table using this pattern:
 
+### Ender Core
+![](https://media.discordapp.net/attachments/1078640052386664488/1089126837218705468/ender_core.png?width=77&height=77) <br>
+The Ender Core is one of the 3 currently existing cores and used to craft various magical items! <br>
+It is a semi rare drop from endermen!
+
+### Blazing Core
+![](https://media.discordapp.net/attachments/1078640052386664488/1089126836975452321/blaze_core.png?width=77&height=77) <br>
+The Blazing Core is dropped from Blazes (or found in nether fortress chests) and used to upgrade the ardo to the ignis temptates spell!
+
+## Explosive Core
+![](https://media.discordapp.net/attachments/1078640052386664488/1089126837529088070/explosive_core.png?width=77&height=77)
+The Explosive Core can be found in burried treasure chests and ship wrecks and used to craft the attonus spell!
+
 ### Spellbooks
 ![](https://media.discordapp.net/attachments/1078640052386664488/1089126353292492881/magical_book.png?width=77&height=77) <br>
 (Internally refered to as "magical_book" at times) <br>
