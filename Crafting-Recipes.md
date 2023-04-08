@@ -15,7 +15,7 @@ These recipes can only be used in the Magical Crafting Table
 ### Auxilliare
 ![](https://media.discordapp.net/attachments/1078640052386664488/1084911970588839936/auxiliare.png?width=570&height=262)
 ### Commovus
-![](https://media.discordapp.net/attachments/1078640052386664488/1084911971519967252/commovus.png?width=570&height=262)
+![](https://media.discordapp.net/attachments/1078640052386664488/1094199906756989058/commovus.png?width=646&height=297)
 ### Circulum Sanitatem
 ![](https://media.discordapp.net/attachments/1078640052386664488/1084911971297665114/circulum_sanitatem.png?width=563&height=262)
 ### Ardo
